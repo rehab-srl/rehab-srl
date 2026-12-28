@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./cover.png" alt="I think in systems" width="100%">
-</p>
-
 # Rehab Zafar
 
 **Technical Team Lead at Sapphire Retail Limited, Lahore.** This is my work account. I lead a development team that builds and runs the company's online store, integrations and internal tools.
