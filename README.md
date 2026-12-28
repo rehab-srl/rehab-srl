@@ -1,72 +1,22 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-  <img src="assets/header-dark.svg" alt="Rehab Zafar — Senior Software Engineer at Sapphire Retail Limited" width="100%">
-</picture>
+<p align="center">
+  <img src="./cover.png" alt="I think in systems" width="100%">
+</p>
 
-<br>
+# Rehab Zafar
 
-I build the backend systems behind retail operations — order management, inventory
-synchronisation, and the APIs that hold storefronts and warehouses in agreement.
-Django, Laravel and FastAPI on the server; React and Vue where it reaches the browser.
+**Technical Team Lead at Sapphire Retail Limited, Lahore.** This is my work account. I lead a development team that builds and runs the company's online store, integrations and internal tools.
 
-Most of my day-to-day work lives in private repositories at Sapphire Retail, so what's
-public here is a fraction of what I actually ship.
+[LinkedIn](https://www.linkedin.com/in/rehabzafar/) · [Website](https://rehabzafar.com) · [Personal GitHub](https://github.com/rehabzafar)
 
-<br>
+## What we build
 
-### Currently
+- **Online store.** Architecture and delivery of [sapphireonline.pk](https://sapphireonline.pk) on AWS, including the traffic peaks during sale events.
+- **Courier integrations.** Booking, cancellation, tracking and returns across local and international couriers, using FastAPI and MuleSoft.
+- **Internal platforms.** The employee portal, the careers site and hiring platform, and tools for retail teams.
+- **Data and AI.** Sales dashboards, demand forecasting and an English/Urdu customer chatbot.
 
-**Order & inventory at scale** — designing the services that keep stock accurate across
-a multi-store retail operation, including the reconciliation logic nobody sees until it breaks.
+## Stack
 
-**Laravel → FastAPI** — migrating legacy PHP endpoints onto async Python, one bounded
-context at a time, without a big-bang rewrite.
+`Python` `FastAPI` `Django REST` `PHP` `Laravel` `React` `Vue` `PostgreSQL` `MySQL` `Redis` `AWS` `MuleSoft` `Power BI`
 
-**Design review** — API contracts, query plans, and the performance work that decides
-whether a sale weekend is uneventful.
-
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
-  <img src="assets/stack-dark.svg" alt="Backend: Django, Django REST, FastAPI, Laravel, Celery. Frontend: React, Vue, TypeScript, Tailwind, Vite. Data: PostgreSQL, MySQL, Redis, Elasticsearch. Platform: Docker, Nginx, GitHub Actions, Linux." width="100%">
-</picture>
-
-<br>
-
-### Selected work
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**[project-name](https://github.com/rehab-srl/project-name)**
-
-One line on what it does and who it's for.
-
-`FastAPI` `PostgreSQL` `Docker`
-
-</td>
-<td width="50%" valign="top">
-
-**[project-name](https://github.com/rehab-srl/project-name)**
-
-One line on what it does and who it's for.
-
-`Django` `React` `Redis`
-
-</td>
-</tr>
-</table>
-
-<br>
-
----
-
-<sub>
-<a href="https://linkedin.com/in/YOUR-HANDLE"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-<a href="mailto:YOUR-EMAIL@example.com"><b>Email</b></a> &nbsp;·&nbsp;
-<a href="https://YOUR-SITE.com"><b>Website</b></a>
-</sub>
+The code here belongs to Sapphire, so the repositories are private.
